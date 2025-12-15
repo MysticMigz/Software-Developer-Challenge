@@ -35,3 +35,4 @@ taskSchema.index({ dueDate: 1 });
 
 module.exports = mongoose.model('Task', taskSchema);
 
+
